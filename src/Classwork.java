@@ -33,5 +33,6 @@ public class Classwork {
         System.out.println("\nThanks, " + name + "!");
         System.out.println("Hardest part: " + hardest);
         System.out.println("Mood: " + mood + "/10");
+        sc.close();
     }
 }
